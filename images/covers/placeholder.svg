@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 480" width="320" height="480" role="img" aria-label="Обложка книги">
+  <rect width="320" height="480" fill="#6B645C"/>
+  <rect width="320" height="480" fill="#fff" opacity=".08"/>
+  <path d="M92 150c26-10 52-8 68 6 16-14 42-16 68-6v170c-26-10-52-8-68 6-16-14-42-16-68-6z" fill="#fff" opacity=".9"/>
+  <path d="M160 156v170" stroke="#6B645C" stroke-width="6"/>
+</svg>
