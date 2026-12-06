@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>О проекте — Книжный ИИ</title>
+  <meta name="description" content="О проекте «Книжный ИИ»: цель, возможности, как устроен подбор книг и какие технологии использованы.">
+  <link rel="canonical" href="https://example.com/o-proekte.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Книжный ИИ">
+  <meta property="og:title" content="О проекте — Книжный ИИ">
+  <meta property="og:description" content="О проекте «Книжный ИИ»: цель, возможности, как устроен подбор книг и какие технологии использованы.">
+  <meta property="og:url" content="https://example.com/o-proekte.html">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script>(function(){try{var t=localStorage.getItem('bookai:theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
+</head>
+<body data-page="o-proekte">
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="index.html" aria-label="Книжный ИИ — на главную">
+      <svg class="logo__icon" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#C8553D"/><path d="M7 10c2.8-1 5.6-.8 9 .7 3.4-1.5 6.2-1.7 9-.7v12c-2.8-1-5.6-.8-9 .7-3.4-1.5-6.2-1.7-9-.7z" fill="#fff"/><path d="M16 10.7v12" stroke="#C8553D" stroke-width="1.4"/><path d="M24.5 4.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z" fill="#fff"/></svg>
+      <span class="logo__text">Книжный <b>ИИ</b></span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="index.html">Главная</a></li>
+<li><a class="site-nav__link" href="podbor.html">Подбор</a></li>
+<li><a class="site-nav__link" href="katalog.html">Каталог</a></li>
+<li><a class="site-nav__link" href="zhanry.html">Жанры</a></li>
+<li><a class="site-nav__link" href="izbrannoe.html">Избранное</a></li>
+<li><a class="site-nav__link is-active" href="o-proekte.html">О проекте</a></li>
+<li><a class="site-nav__link" href="kontakty.html">Контакты</a></li>
+        <li class="site-nav__extra">
+          <button class="site-nav__button js-settings-open" type="button">Настройки ИИ</button>
+          <button class="site-nav__button js-theme-toggle" type="button">Переключить тему</button>
+        </li>
+      </ul>
+    </nav>
+    <div class="site-header__actions">
+      <span class="mode-badge js-mode-badge">Демо</span>
+      <a class="icon-btn" href="izbrannoe.html" aria-label="Избранное"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><span class="icon-btn__badge js-fav-count" hidden>0</span></a>
+      <button class="icon-btn js-settings-open" type="button" aria-label="Настройки ИИ"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.14 12.94c.04-.3.06-.61.06-.94s-.02-.64-.07-.94l2.03-1.58a.49.49 0 00.12-.61l-1.92-3.32a.49.49 0 00-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.48.48 0 00-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.49.49 0 00-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 00-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6a3.6 3.6 0 110-7.2 3.6 3.6 0 010 7.2z"/></svg></button>
+      <button class="icon-btn js-theme-toggle" type="button" aria-label="Переключить тему"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg></button>
+    </div>
+    <button class="burger js-burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<noscript><p class="noscript">Для подбора книг нужен JavaScript. Включите его в браузере и обновите страницу.</p></noscript>
+<main id="main">
+<div class="page-head">
+  <div class="container">
+    <h1>О проекте</h1>
+    <p class="page-head__lead">«Книжный ИИ» — учебный индивидуальный проект: веб-сайт, который подбирает книги и рассказы по описанию пользователя.</p>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="container about-grid">
+    <div class="prose">
+      <h2 class="mt-0">Зачем нужен сервис</h2>
+      <p>Часто хочется почитать что-то конкретное, но непонятно, что именно. Поиск по названию не помогает, если название забыто, а список жанров слишком широк. «Книжный ИИ» решает эту задачу: достаточно описать книгу своими словами.</p>
+
+      <h2>Что умеет сайт</h2>
+      <ul>
+        <li>Подбирать книги и рассказы по текстовому описанию — с объяснением, почему каждая книга подходит.</li>
+        <li>Сочетать жанры, настроение, объём и эпоху в «конструкторе подборки».</li>
+        <li>Искать книгу по сюжету, если пользователь не помнит её название.</li>
+        <li>Хранить избранное и историю запросов прямо в браузере.</li>
+      </ul>
+
+      <h2>Задачи проекта</h2>
+      <ol>
+        <li>Составить локальную базу не менее чем из 150 произведений разных жанров и форматов.</li>
+        <li>Реализовать поиск по описанию и сюжету с ранжированием результатов.</li>
+        <li>Подключить языковую модель и предусмотреть запасной демо-режим без интернета.</li>
+        <li>Сделать удобный интерфейс: каталог, страницы жанров, избранное, светлую и тёмную темы.</li>
+        <li>Проверить работу сайта на компьютере и телефоне.</li>
+      </ol>
+
+      <h2>Как устроен подбор</h2>
+      <div class="scheme">
+        <span class="scheme__step">Запрос пользователя</span><span class="scheme__arrow" aria-hidden="true">→</span>
+        <span class="scheme__step">Локальный отбор кандидатов</span><span class="scheme__arrow" aria-hidden="true">→</span>
+        <span class="scheme__step">Языковая модель</span><span class="scheme__arrow" aria-hidden="true">→</span>
+        <span class="scheme__step">Карточки с объяснением</span>
+      </div>
+      <p>Сначала локальный алгоритм (поиск по ключевым словам с ранжированием BM25) отбирает из базы 25 самых подходящих книг. Затем языковая модель выбирает из них лучшие и объясняет выбор. Если модель недоступна, сайт автоматически переключается на демо-режим и подбирает книги сам.</p>
+
+      <h2>Технологии</h2>
+      <div class="tech-list">
+        <span class="badge">HTML5</span>
+        <span class="badge">CSS3</span>
+        <span class="badge">JavaScript (ES2019)</span>
+        <span class="badge">localStorage</span>
+        <span class="badge">Open Library API</span>
+        <span class="badge">OpenAI-совместимый API</span>
+      </div>
+      <p class="mt-2">Сайт написан на чистом HTML, CSS и JavaScript без фреймворков и сборщиков. Все данные хранятся в браузере, а внешние запросы идут только к публичным API.</p>
+    </div>
+
+    <aside>
+      <div class="card">
+        <h2 class="section__title">Об авторе</h2>
+        <p>Автор проекта: <b>Имя Фамилия</b>, <b>класс / группа</b>.</p>
+        <p>Руководитель: <b>Имя Фамилия</b>.</p>
+        <p class="muted">Замените этот текст своими данными перед защитой проекта.</p>
+      </div>
+      <div class="card mt-3">
+        <h2 class="section__title">Частые вопросы</h2>
+        <div class="accordion js-accordion">
+        <div class="accordion__item"><h3><button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="faq-1" id="faq-1-btn">Нужен ли интернет для работы сайта?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="accordion__panel" id="faq-1" role="region" aria-labelledby="faq-1-btn" hidden>В демо-режиме — нет. База книг и алгоритм подбора встроены в сайт. Интернет нужен только для загрузки обложек и для работы настоящей языковой модели.</div></div>
+        <div class="accordion__item"><h3><button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-2-btn">Откуда берутся книги?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="accordion__panel" id="faq-2" role="region" aria-labelledby="faq-2-btn" hidden>Основная база — 163 произведения, отобранные вручную. Если модель предложит книгу, которой нет в базе, сайт попробует найти её в каталоге Open Library.</div></div>
+        <div class="accordion__item"><h3><button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-3-btn">Где хранятся избранное и история?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="accordion__panel" id="faq-3" role="region" aria-labelledby="faq-3-btn" hidden>Только в вашем браузере (localStorage). Эти данные никуда не отправляются.</div></div>
+        <div class="accordion__item"><h3><button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-4-btn">Безопасно ли хранить API-ключ в браузере?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="accordion__panel" id="faq-4" role="region" aria-labelledby="faq-4-btn" hidden>Для учебного проекта — да. Для настоящего публичного сайта ключ должен храниться на сервере, а браузер должен обращаться к нему через прокси.</div></div>
+        <div class="accordion__item"><h3><button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-5-btn">Может ли ИИ ошибиться?<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="accordion__panel" id="faq-5" role="region" aria-labelledby="faq-5-btn" hidden>Да: языковая модель иногда ошибается в названиях и авторах. Поэтому её ответ проверяется по локальной базе и каталогу, а рядом с каждой книгой есть ссылки для проверки.</div></div>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div>
+        <p class="site-footer__title">Книжный ИИ</p>
+        <p class="site-footer__text">Сервис подбора книг и рассказов с помощью искусственного интеллекта. Учебный индивидуальный проект.</p>
+      </div>
+      <div>
+        <p class="site-footer__title">Разделы</p>
+        <ul class="site-footer__links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="o-proekte.html">О проекте</a></li>
+          <li><a href="kontakty.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-footer__title">Сервис</p>
+        <ul class="site-footer__links">
+          <li><a href="podbor.html">Подбор по описанию</a></li>
+          <li><a href="katalog.html">Каталог</a></li>
+          <li><a href="zhanry.html">Жанры</a></li>
+          <li><a href="izbrannoe.html">Избранное</a></li>
+          <li><button class="link-btn js-settings-open" type="button">Настройки ИИ</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 «Книжный ИИ». Учебный проект.</span>
+      <span>Демо-режим работает без интернета</span>
+      <span>Обложки книг: Google Books и Open Library</span>
+    </div>
+  </div>
+</footer>
+<div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+<div id="modal-root"></div>
+<script defer src="api/config.js"></script>
+<script defer src="js/core/utils.js"></script>
+<script defer src="js/core/storage.js"></script>
+<script defer src="js/core/theme.js"></script>
+<script defer src="js/data/genres.js"></script>
+<script defer src="js/data/books.js"></script>
+<script defer src="js/data/covers.js"></script>
+<script defer src="js/core/search.js"></script>
+<script defer src="api/books-api.js"></script>
+<script defer src="api/ai.js"></script>
+<script defer src="js/ui/toast.js"></script>
+<script defer src="js/ui/book-card.js"></script>
+<script defer src="js/ui/filters.js"></script>
+<script defer src="js/ui/modal.js"></script>
+<script defer src="js/ui/header.js"></script>
+<script defer src="js/ui/settings.js"></script>
+<script defer src="js/main.js"></script>
+</body>
+</html>

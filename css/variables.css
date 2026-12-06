@@ -1,0 +1,53 @@
+/* Книжный ИИ — дизайн-токены */
+:root {
+  --bg: #FAF6EF;
+  --surface: #FFFFFF;
+  --surface-2: #F3EDE2;
+  --text: #1E1B18;
+  --muted: #6B645C;
+  --accent: #C8553D;
+  --accent-hover: #B14630;
+  --on-accent: #FFFFFF;
+  --accent-2: #2F6F6A;
+  --border: #E6DED2;
+  --danger: #B3261E;
+  --success: #2E7D5B;
+
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --radius-s: 8px;
+  --radius-m: 12px;
+  --radius-l: 16px;
+
+  --shadow-s: 0 1px 2px rgba(30, 27, 24, .06), 0 2px 8px rgba(30, 27, 24, .06);
+  --shadow-m: 0 4px 16px rgba(30, 27, 24, .10);
+  --shadow-l: 0 12px 40px rgba(30, 27, 24, .18);
+
+  --container: 1200px;
+  --header-h: 68px;
+  --transition: 180ms ease;
+
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #15120F;
+  --surface: #1E1A16;
+  --surface-2: #26211C;
+  --text: #EFE8DD;
+  --muted: #A59C90;
+  --accent: #E0765C;
+  --accent-hover: #EB8B72;
+  --on-accent: #1E1B18;
+  --accent-2: #4FA39B;
+  --border: #2E2822;
+  --danger: #F2B8B5;
+  --success: #7CC9A5;
+
+  --shadow-s: 0 1px 2px rgba(0, 0, 0, .3), 0 2px 8px rgba(0, 0, 0, .25);
+  --shadow-m: 0 4px 16px rgba(0, 0, 0, .4);
+  --shadow-l: 0 12px 40px rgba(0, 0, 0, .55);
+
+  color-scheme: dark;
+}

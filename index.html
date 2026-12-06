@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Книжный ИИ — подбор книг с помощью искусственного интеллекта</title>
+  <meta name="description" content="Сервис подбирает книги и рассказы по описанию, сочетанию жанров или сюжету, если вы не помните название.">
+  <link rel="canonical" href="https://example.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Книжный ИИ">
+  <meta property="og:title" content="Книжный ИИ — подбор книг с помощью искусственного интеллекта">
+  <meta property="og:description" content="Сервис подбирает книги и рассказы по описанию, сочетанию жанров или сюжету, если вы не помните название.">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script>(function(){try{var t=localStorage.getItem('bookai:theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
+</head>
+<body data-page="index">
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="index.html" aria-label="Книжный ИИ — на главную">
+      <svg class="logo__icon" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#C8553D"/><path d="M7 10c2.8-1 5.6-.8 9 .7 3.4-1.5 6.2-1.7 9-.7v12c-2.8-1-5.6-.8-9 .7-3.4-1.5-6.2-1.7-9-.7z" fill="#fff"/><path d="M16 10.7v12" stroke="#C8553D" stroke-width="1.4"/><path d="M24.5 4.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z" fill="#fff"/></svg>
+      <span class="logo__text">Книжный <b>ИИ</b></span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link is-active" href="index.html">Главная</a></li>
+<li><a class="site-nav__link" href="podbor.html">Подбор</a></li>
+<li><a class="site-nav__link" href="katalog.html">Каталог</a></li>
+<li><a class="site-nav__link" href="zhanry.html">Жанры</a></li>
+<li><a class="site-nav__link" href="izbrannoe.html">Избранное</a></li>
+<li><a class="site-nav__link" href="o-proekte.html">О проекте</a></li>
+<li><a class="site-nav__link" href="kontakty.html">Контакты</a></li>
+        <li class="site-nav__extra">
+          <button class="site-nav__button js-settings-open" type="button">Настройки ИИ</button>
+          <button class="site-nav__button js-theme-toggle" type="button">Переключить тему</button>
+        </li>
+      </ul>
+    </nav>
+    <div class="site-header__actions">
+      <span class="mode-badge js-mode-badge">Демо</span>
+      <a class="icon-btn" href="izbrannoe.html" aria-label="Избранное"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><span class="icon-btn__badge js-fav-count" hidden>0</span></a>
+      <button class="icon-btn js-settings-open" type="button" aria-label="Настройки ИИ"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.14 12.94c.04-.3.06-.61.06-.94s-.02-.64-.07-.94l2.03-1.58a.49.49 0 00.12-.61l-1.92-3.32a.49.49 0 00-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.48.48 0 00-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.49.49 0 00-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 00-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6a3.6 3.6 0 110-7.2 3.6 3.6 0 010 7.2z"/></svg></button>
+      <button class="icon-btn js-theme-toggle" type="button" aria-label="Переключить тему"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg></button>
+    </div>
+    <button class="burger js-burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<noscript><p class="noscript">Для подбора книг нужен JavaScript. Включите его в браузере и обновите страницу.</p></noscript>
+<main id="main">
+<section class="hero">
+  <div class="container hero__grid">
+    <div class="hero__content">
+      <p class="hero__eyebrow"><span class="hero__eyebrow-dot" aria-hidden="true"></span>Учебный проект · подбор книг с ИИ</p>
+      <h1 class="hero__title"><span class="hero__title-line">Опишите книгу —</span> <span class="hero__title-accent">ИИ подберёт</span></h1>
+      <p class="hero__lead">Напишите своими словами, что хотите прочитать, или выберите жанры. Сервис найдёт книги и рассказы, даже если вы не помните название.</p>
+      <form class="hero__form" id="ai-form">
+        <label class="visually-hidden" for="ai-text">Опишите, какую книгу вы ищете</label>
+        <textarea class="textarea" id="ai-text" name="text" rows="3" placeholder="Например: детектив в заснеженном поезде, где все подозреваемые едут в одном вагоне"></textarea>
+        <div class="hero__form-row">
+          <span class="hero__hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg>Можно описать сюжет, тему или настроение.</span>
+          <button class="btn hero__submit" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l1.8 5.6L19.5 9l-5.7 1.4L12 16l-1.8-5.6L4.5 9l5.7-1.4L12 2zm6.5 12l.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9.9-2.6z"/></svg>Подобрать</button>
+        </div>
+      </form>
+      <div class="examples">
+        <p class="examples__label">Примеры запросов:</p>
+        <div class="chips">
+          <button class="chip js-example" type="button" data-text="Мальчик нашёл кольцо и вместе с друзьями отправился к вулкану"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="14.5" r="5.5"/><path d="M9.5 8.5L12 4l2.5 4.5L12 10z"/></svg>Мальчик нашёл кольцо…</button>
+          <button class="chip js-example" type="button" data-text="Детектив в заснеженном поезде, все подозреваемые едут в одном вагоне"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.6-4.6"/></svg>Детектив в поезде</button>
+          <button class="chip js-example" type="button" data-text="Что-то тёплое и уютное на вечер, без жестокости"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.6A4 4 0 0112 8a4 4 0 017 2.4C19 15.6 12 20 12 20z"/></svg>Тёплое и уютное</button>
+          <button class="chip js-example" type="button" data-text="Рассказ, где человек просыпается в пустом городе и ищет других людей"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V9l6-3v15M10 21h10V11l-5-2v12M14 14h2M14 17h2M6.5 12h1.5M6.5 15h1.5"/></svg>Рассказ про пустой город</button>
+          <button class="chip js-example" type="button" data-text="Книга про искусственный интеллект и будущее человечества"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>Про будущее и ИИ</button>
+        </div>
+      </div>
+      <ul class="hero__stats">
+        <li class="hero__stat" style="--stat-color: var(--accent)"><span class="hero__stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5c2.5-1 5-.8 8 .8 3-1.6 5.5-1.8 8-.8v13c-2.5-1-5-.8-8 .8-3-1.6-5.5-1.8-8-.8z"/><path d="M12 5.8v13"/></svg></span><span><b class="js-stat-books">163</b><span class="hero__stat-label js-stat-books-label">книги в базе</span></span></li>
+        <li class="hero__stat" style="--stat-color: var(--accent-2)"><span class="hero__stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></span><span><b class="js-stat-genres">16</b><span class="hero__stat-label js-stat-genres-label">жанров</span></span></li>
+        <li class="hero__stat" style="--stat-color: var(--hero-gold)"><span class="hero__stat-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l1.8 5.6L19.5 9l-5.7 1.4L12 16l-1.8-5.6L4.5 9l5.7-1.4L12 2zm6.5 12l.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9.9-2.6z"/></svg></span><span><b>3</b><span class="hero__stat-label">способа подбора</span></span></li>
+      </ul>
+    </div>
+    <div class="hero__scene">
+      <div class="hero__halo" aria-hidden="true"></div>
+      <img class="hero__image" src="images/hero.svg" alt="Стопка книг с искрами" width="420" height="360">
+      <div class="hero__bubble" aria-hidden="true">
+        <span class="hero__bubble-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l1.8 5.6L19.5 9l-5.7 1.4L12 16l-1.8-5.6L4.5 9l5.7-1.4L12 2zm6.5 12l.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9.9-2.6z"/></svg></span>
+        <span class="hero__bubble-text"><b>ИИ подобрал 3 книги</b><span>по вашему описанию</span></span>
+      </div>
+      <div class="hero__books" id="hero-books"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="results" hidden aria-live="polite">
+  <div class="container">
+    <div class="results-bar">
+      <h2 class="section__title mb-0">Результаты подбора</h2>
+      <button class="btn btn--ghost btn--sm" id="results-hide" type="button">Скрыть</button>
+    </div>
+    <div id="results-box"></div>
+  </div>
+</section>
+
+<section class="section" id="constructor">
+  <div class="container">
+    <div class="section__head">
+      <h2 class="section__title">Конструктор жанров</h2>
+      <p class="section__lead">Выберите до трёх жанров — сервис покажет книги, которые сочетают их лучше всего.</p>
+    </div>
+    <div class="constructor">
+      <div class="constructor__row">
+        <span class="constructor__label" id="genres-label">Жанры (до трёх)</span>
+        <div class="chips" id="genre-chips" role="group" aria-labelledby="genres-label"></div>
+      </div>
+      <div class="constructor__row">
+        <div class="constructor__options">
+          <div><span class="constructor__label" id="lbl-format">Объём</span><div class="segmented" role="radiogroup" aria-labelledby="lbl-format"><label class="segmented__label"><input class="segmented__input" type="radio" name="format" value="any" checked><span class="segmented__text">Любой</span></label><label class="segmented__label"><input class="segmented__input" type="radio" name="format" value="rasskaz"><span class="segmented__text">Рассказ</span></label><label class="segmented__label"><input class="segmented__input" type="radio" name="format" value="povest"><span class="segmented__text">Повесть</span></label><label class="segmented__label"><input class="segmented__input" type="radio" name="format" value="roman"><span class="segmented__text">Роман</span></label><label class="segmented__label"><input class="segmented__input" type="radio" name="format" value="sbornik"><span class="segmented__text">Сборник</span></label></div></div>
+          <div><span class="constructor__label" id="lbl-mood">Настроение</span><div class="segmented" role="radiogroup" aria-labelledby="lbl-mood"><label class="segmented__label"><input class="segmented__input" type="radio" name="mood" value="any" checked><span class="segmented__text">Любое</span></label><label class="segmented__label"><input class="segmented__input" type="radio" name="mood" value="legkoe"><span class="segmented__text">Лёгкое</span></label><label class="segmented__label"><input class="segmented__input" type="radio" name="mood" value="napryazhennoe"><span class="segmented__text">Напряжённое</span></label><label class="segmented__label"><input class="segmented__input" type="radio" name="mood" value="grustnoe"><span class="segmented__text">Грустное</span></label><label class="segmented__label"><input class="segmented__input" type="radio" name="mood" value="vdohnovlyayuschee"><span class="segmented__text">Вдохновляющее</span></label></div></div>
+          <div><span class="constructor__label" id="lbl-era">Эпоха</span><div class="segmented" role="radiogroup" aria-labelledby="lbl-era"><label class="segmented__label"><input class="segmented__input" type="radio" name="era" value="any" checked><span class="segmented__text">Любая</span></label><label class="segmented__label"><input class="segmented__input" type="radio" name="era" value="klassika"><span class="segmented__text">Классика</span></label><label class="segmented__label"><input class="segmented__input" type="radio" name="era" value="sovremennaya"><span class="segmented__text">Современная</span></label></div></div>
+        </div>
+      </div>
+      <button class="btn" id="genre-submit" type="button">Показать подборку</button>
+      <p class="constructor__hint">Любите короткие произведения? <a href="katalog.html?genres=rasskazy">Рассказы и сборники</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container">
+    <div class="section__head">
+      <h2 class="section__title">Как это работает</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="step__num">1</span>
+        <h3 class="step__title">Опишите запрос</h3>
+        <p class="step__text">Напишите своими словами, что хотите прочитать: жанр, настроение, сюжет или тему.</p>
+      </div>
+      <div class="step">
+        <span class="step__num">2</span>
+        <h3 class="step__title">ИИ отбирает</h3>
+        <p class="step__text">Алгоритм ищет подходящие книги в базе, а языковая модель выбирает лучшие и объясняет почему.</p>
+      </div>
+      <div class="step">
+        <span class="step__num">3</span>
+        <h3 class="step__title">Выбирайте</h3>
+        <p class="step__text">Откройте карточку книги, сохраните её в избранное или узнайте, где её читать.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section__head">
+      <h2 class="section__title">Популярное</h2>
+      <p class="section__lead">Книги, с которых удобно начать знакомство с сервисом.</p>
+    </div>
+    <div class="books-grid" id="popular-grid"></div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div>
+        <p class="site-footer__title">Книжный ИИ</p>
+        <p class="site-footer__text">Сервис подбора книг и рассказов с помощью искусственного интеллекта. Учебный индивидуальный проект.</p>
+      </div>
+      <div>
+        <p class="site-footer__title">Разделы</p>
+        <ul class="site-footer__links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="o-proekte.html">О проекте</a></li>
+          <li><a href="kontakty.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-footer__title">Сервис</p>
+        <ul class="site-footer__links">
+          <li><a href="podbor.html">Подбор по описанию</a></li>
+          <li><a href="katalog.html">Каталог</a></li>
+          <li><a href="zhanry.html">Жанры</a></li>
+          <li><a href="izbrannoe.html">Избранное</a></li>
+          <li><button class="link-btn js-settings-open" type="button">Настройки ИИ</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 «Книжный ИИ». Учебный проект.</span>
+      <span>Демо-режим работает без интернета</span>
+      <span>Обложки книг: Google Books и Open Library</span>
+    </div>
+  </div>
+</footer>
+<div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+<div id="modal-root"></div>
+<script defer src="api/config.js"></script>
+<script defer src="js/core/utils.js"></script>
+<script defer src="js/core/storage.js"></script>
+<script defer src="js/core/theme.js"></script>
+<script defer src="js/data/genres.js"></script>
+<script defer src="js/data/books.js"></script>
+<script defer src="js/data/covers.js"></script>
+<script defer src="js/core/search.js"></script>
+<script defer src="api/books-api.js"></script>
+<script defer src="api/ai.js"></script>
+<script defer src="js/ui/toast.js"></script>
+<script defer src="js/ui/book-card.js"></script>
+<script defer src="js/ui/filters.js"></script>
+<script defer src="js/ui/modal.js"></script>
+<script defer src="js/ui/header.js"></script>
+<script defer src="js/ui/settings.js"></script>
+<script defer src="js/pages/index.js"></script>
+<script defer src="js/main.js"></script>
+</body>
+</html>

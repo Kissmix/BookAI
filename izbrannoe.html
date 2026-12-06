@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Избранное — Книжный ИИ</title>
+  <meta name="description" content="Сохранённые книги: список хранится в браузере, его можно скачать в JSON.">
+  <link rel="canonical" href="https://example.com/izbrannoe.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Книжный ИИ">
+  <meta property="og:title" content="Избранное — Книжный ИИ">
+  <meta property="og:description" content="Сохранённые книги: список хранится в браузере, его можно скачать в JSON.">
+  <meta property="og:url" content="https://example.com/izbrannoe.html">
+  <meta property="og:locale" content="ru_RU">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script>(function(){try{var t=localStorage.getItem('bookai:theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
+</head>
+<body data-page="izbrannoe">
+<a class="skip-link" href="#main">Перейти к содержимому</a>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="index.html" aria-label="Книжный ИИ — на главную">
+      <svg class="logo__icon" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#C8553D"/><path d="M7 10c2.8-1 5.6-.8 9 .7 3.4-1.5 6.2-1.7 9-.7v12c-2.8-1-5.6-.8-9 .7-3.4-1.5-6.2-1.7-9-.7z" fill="#fff"/><path d="M16 10.7v12" stroke="#C8553D" stroke-width="1.4"/><path d="M24.5 4.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z" fill="#fff"/></svg>
+      <span class="logo__text">Книжный <b>ИИ</b></span>
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="index.html">Главная</a></li>
+<li><a class="site-nav__link" href="podbor.html">Подбор</a></li>
+<li><a class="site-nav__link" href="katalog.html">Каталог</a></li>
+<li><a class="site-nav__link" href="zhanry.html">Жанры</a></li>
+<li><a class="site-nav__link is-active" href="izbrannoe.html">Избранное</a></li>
+<li><a class="site-nav__link" href="o-proekte.html">О проекте</a></li>
+<li><a class="site-nav__link" href="kontakty.html">Контакты</a></li>
+        <li class="site-nav__extra">
+          <button class="site-nav__button js-settings-open" type="button">Настройки ИИ</button>
+          <button class="site-nav__button js-theme-toggle" type="button">Переключить тему</button>
+        </li>
+      </ul>
+    </nav>
+    <div class="site-header__actions">
+      <span class="mode-badge js-mode-badge">Демо</span>
+      <a class="icon-btn" href="izbrannoe.html" aria-label="Избранное"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><span class="icon-btn__badge js-fav-count" hidden>0</span></a>
+      <button class="icon-btn js-settings-open" type="button" aria-label="Настройки ИИ"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.14 12.94c.04-.3.06-.61.06-.94s-.02-.64-.07-.94l2.03-1.58a.49.49 0 00.12-.61l-1.92-3.32a.49.49 0 00-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.48.48 0 00-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.49.49 0 00-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 00-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6a3.6 3.6 0 110-7.2 3.6 3.6 0 010 7.2z"/></svg></button>
+      <button class="icon-btn js-theme-toggle" type="button" aria-label="Переключить тему"><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg></button>
+    </div>
+    <button class="burger js-burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<noscript><p class="noscript">Для подбора книг нужен JavaScript. Включите его в браузере и обновите страницу.</p></noscript>
+<main id="main">
+<div class="page-head">
+  <div class="container">
+    <h1>Избранное</h1>
+    <p class="page-head__lead">Книги, которые вы сохранили. Список хранится только в этом браузере.</p>
+  </div>
+</div>
+
+<section class="section section--tight">
+  <div class="container">
+    <div class="results-bar">
+      <p class="mb-0" id="fav-count" aria-live="polite"></p>
+      <div class="chips">
+        <button class="btn btn--ghost btn--sm" id="fav-export" type="button" hidden>Скачать JSON</button>
+        <button class="btn btn--danger btn--sm" id="fav-clear" type="button" hidden>Очистить всё</button>
+      </div>
+    </div>
+    <div class="books-grid" id="fav-grid"></div>
+    <div class="empty" id="fav-empty">
+      <img class="mx-auto mb-2" src="images/icons/book.svg" alt="" width="72" height="72">
+      <h2 class="empty__title">Пока ничего не сохранено</h2>
+      <p>Нажмите на сердечко на карточке книги, чтобы добавить её сюда.</p>
+      <a class="btn" href="podbor.html">Подобрать книгу</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div>
+        <p class="site-footer__title">Книжный ИИ</p>
+        <p class="site-footer__text">Сервис подбора книг и рассказов с помощью искусственного интеллекта. Учебный индивидуальный проект.</p>
+      </div>
+      <div>
+        <p class="site-footer__title">Разделы</p>
+        <ul class="site-footer__links">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="o-proekte.html">О проекте</a></li>
+          <li><a href="kontakty.html">Контакты</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-footer__title">Сервис</p>
+        <ul class="site-footer__links">
+          <li><a href="podbor.html">Подбор по описанию</a></li>
+          <li><a href="katalog.html">Каталог</a></li>
+          <li><a href="zhanry.html">Жанры</a></li>
+          <li><a href="izbrannoe.html">Избранное</a></li>
+          <li><button class="link-btn js-settings-open" type="button">Настройки ИИ</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 «Книжный ИИ». Учебный проект.</span>
+      <span>Демо-режим работает без интернета</span>
+      <span>Обложки книг: Google Books и Open Library</span>
+    </div>
+  </div>
+</footer>
+<div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+<div id="modal-root"></div>
+<script defer src="api/config.js"></script>
+<script defer src="js/core/utils.js"></script>
+<script defer src="js/core/storage.js"></script>
+<script defer src="js/core/theme.js"></script>
+<script defer src="js/data/genres.js"></script>
+<script defer src="js/data/books.js"></script>
+<script defer src="js/data/covers.js"></script>
+<script defer src="js/core/search.js"></script>
+<script defer src="api/books-api.js"></script>
+<script defer src="api/ai.js"></script>
+<script defer src="js/ui/toast.js"></script>
+<script defer src="js/ui/book-card.js"></script>
+<script defer src="js/ui/filters.js"></script>
+<script defer src="js/ui/modal.js"></script>
+<script defer src="js/ui/header.js"></script>
+<script defer src="js/ui/settings.js"></script>
+<script defer src="js/pages/izbrannoe.js"></script>
+<script defer src="js/main.js"></script>
+</body>
+</html>
